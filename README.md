@@ -14,8 +14,8 @@
 
 ### 📦 安装使用
 
-1.  **安装扩展**：首先确保浏览器已安装 [Tampermonkey (油猴)](https://www.tampermonkey.net/) 或 ScriptCat。
-2.  **安装脚本**：[点击前往 ScriptCat 安装脚本](https://scriptcat.org/zh-CN/script-show-page/5715)
+1.  **安装扩展**：首先确保浏览器已安装 [Tampermonkey (油猴)](https://www.tampermonkey.net/) 或 [脚本猫](https://scriptcat.org/zh-CN)。
+2.  **安装脚本**：[点击前往脚本猫安装脚本](https://scriptcat.org/zh-CN/script-show-page/5715)
 3.  **开始使用**：在 ChatGPT 聊天页面侧边栏或操作区即可看到导出按钮。
 
 -----
